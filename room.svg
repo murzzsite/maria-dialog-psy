@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 680" role="img" aria-labelledby="title">
+<title id="title">Два кресла у высокого окна с видом на озеро и сосны</title>
+<defs>
+<clipPath id="window"><path d="M66 522V270a254 254 0 0 1 508 0v252Z"/></clipPath>
+<g id="tree"><path d="M-3 15 0-190 4 15" fill="#204d44"/><path d="M1-191q-11 38-25 50l12-3-19 35 13-5-27 49 14-8-21 38 22-8-32 40 62-13 67 15-32-37 18 2-29-44 19 10-28-48 18 5-24-39 16 6Z" fill="currentColor"/></g>
+<g id="chair">
+<path d="M60 535 47 647h9l35-111m93 1 30 104h9l-10-113" fill="#4a372d"/>
+<path d="M34 524 20 388C11 299 166 294 185 405l28 111Z" fill="#9c4931"/>
+<path d="M72 511 56 376q-6-47 41-48 77-1 88 71l23 112" fill="#d9784b"/>
+<path d="M93 461q52 14 112 0l32-39q20-18 25 4l-9 102q-4 36-37 37l-127 8Z" fill="#a8492b"/>
+<path d="M88 480q20-20 110-12 44 2 47 19t-27 21H94Z" fill="#f3a05f"/>
+<path d="M39 511q7 70 68 64l106-2 14-55-104-5Z" fill="#c86440"/>
+<path d="M30 520 18 419q0-26 21-26 23-1 37 25l52 109q14 49-33 48-56 2-65-55" fill="#b35135"/>
+<path d="M24 401q35-25 63 48l38 79" fill="none" stroke="#f59b61" stroke-width="5"/>
+<path d="M127 434 117 379q20 13 52 5l19 58q-20 14-54 15Z" fill="#f4d396"/>
+<path d="M141 396q24 14 36 42m-46-27q12 4 21 29" stroke="#bc7240" fill="none" stroke-width="3"/>
+</g>
+<filter id="paper"><feTurbulence type="fractalNoise" baseFrequency=".67" numOctaves="3" stitchTiles="stitch"/></filter>
+</defs>
+<g clip-path="url(#window)">
+<rect width="640" height="550" fill="#f0d7b0"/>
+<circle cx="385" cy="147" r="74" fill="#fffbdf"/>
+<path fill="#dba680" d="M0 300Q122 241 216 234T437 200Q526 162 640 119V506H0"/>
+<path fill="#a2ae8a" d="M0 171q122-3 250 64t390 9v288H0"/>
+<path fill="#597668" d="M0 298q80-71 221-15t419-89v300H0"/>
+<path fill="#a8c5b2" d="M0 299h640v223H0z"/>
+<path fill="#f6dfb4" d="m344 307 84 1-50 7 28 3-81 4 41 6-84 5 113 3-30 6 55 2-159 6 77 5-117 21 111-3-47 7 89 1-29 12 82 3-120 11 109 1-152 19 36-19-59 5 65-19-85-4 59-10-18-11 44-12-52 2 34-13-119 3 133-21-19-4 49-6-31-5z"/>
+<path fill="#2c5b51" d="M60 298q75-43 189 24l-202 8m600-65Q556 240 411 314l220 16z"/>
+<g color="#355d50"><use href="#tree" transform="translate(145 310) scale(.66)"/><use href="#tree" transform="translate(183 308) scale(.36)"/><use href="#tree" transform="translate(477 294) scale(.46)"/><use href="#tree" transform="translate(521 293) scale(.72)"/></g>
+<g color="#1e473f"><use href="#tree" transform="translate(90 376) scale(1.34)"/><use href="#tree" transform="translate(557 389) scale(1.12)"/><use href="#tree" transform="translate(489 459) scale(.62)"/></g>
+<path d="M251 127q14-5 25 6 7-14 20-16m-77 38q9-2 15 5 6-10 14-9" stroke="#3b574d" stroke-width="3" fill="none"/>
+<path d="M0 463q157-80 255-12t385-60v152H0" fill="#6e886d"/>
+<path d="M0 485q100-22 246-3t394-16v65H0" fill="#2d594d"/>
+</g>
+<ellipse cx="319" cy="592" rx="310" ry="78" fill="#e1cfb0"/>
+<ellipse cx="319" cy="592" rx="276" ry="62" stroke="#fcf1d7" fill="none" stroke-width="2"/>
+<path fill="#584434" d="M304 482h32l-7 98 34 12h-87l34-12z"/>
+<ellipse cx="320" cy="484" rx="79" ry="18" fill="#6c4833"/><ellipse cx="320" cy="477" rx="79" ry="16" fill="#b98559"/>
+<path d="M284 451h29l-4 25h-20zm57-5h28l-5 27h-19z" fill="#fff2d6"/>
+<path d="M310 457q15-9 11 4t-12 4m34-15q-13-1-11 6t13 7" fill="none" stroke="#fff2d6" stroke-width="4"/>
+<use href="#chair"/><use href="#chair" transform="translate(640 0) scale(-1 1)"/>
+<path d="M66 290a254 254 0 0 1 508-20v247H66Z" filter="url(#paper)" opacity=".085"/>
+</svg>
